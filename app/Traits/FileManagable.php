@@ -76,7 +76,7 @@ trait FileManagable
         }
     }
 
-    private function deleteFile(string $folder, string $file = null): void
+    private function deleteFile(string $folder, ?string $file = null): void
     {
         try {
             if (File::exists($path = public_path($this->path . "/$folder/$file"))) {

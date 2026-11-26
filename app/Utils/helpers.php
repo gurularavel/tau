@@ -400,7 +400,7 @@ if (!function_exists('gradient')) {
 }
 
 if (!function_exists('image')) {
-    function image(string $folder, string $file = null, ?int $width = 70, ?string $alt = null, ?string $class = null, ?string $style = null): string
+    function image(string $folder, ?string $file = null, ?int $width = 70, ?string $alt = null, ?string $class = null, ?string $style = null): string
     {
         if ($file) {
             $path = "uploads/$folder/$file";
@@ -427,7 +427,7 @@ if (!function_exists('video')) {
      * @return string
      */
     if (!function_exists('video')) {
-        function video(string $folder, string $file = null, ?int $width = 320, ?int $height = 240, ?string $class = null, ?string $style = null): string
+        function video(string $folder, ?string $file = null, ?int $width = 320, ?int $height = 240, ?string $class = null, ?string $style = null): string
         {
             $path = $file ? "uploads/$folder/$file" : null;
             $widthAttribute = $width ? ' width="' . $width . '"' : '';
@@ -450,7 +450,7 @@ if (!function_exists('video')) {
 }
 
 if (!function_exists('fileView')) {
-    function fileView(string $folder, string $file = null, ?int $width = 70, ?string $alt = null, ?string $class = null, ?string $style = null, ?string $fileImage = null): string
+    function fileView(string $folder, ?string $file = null, ?int $width = 70, ?string $alt = null, ?string $class = null, ?string $style = null, ?string $fileImage = null): string
     {
         if ($file) {
             $path = "/uploads/$folder/$file";
@@ -541,7 +541,7 @@ if (!function_exists('language_switch')) {
 }
 
 if (!function_exists('menu')) {
-    function menu(string $name, string $type = null): bool
+    function menu(string $name, ?string $type = null): bool
     {
         $routeName = Route::currentRouteName();
         $routeParts = explode('.', $routeName);

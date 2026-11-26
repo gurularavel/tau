@@ -9,7 +9,7 @@ use Throwable;
 
 trait Loggable
 {
-    public function infoLog(string $channel, string $message, array $context = null): void
+    public function infoLog(string $channel, string $message, ?array $context = null): void
     {
         Log::channel($channel)->info($message, $context);
     }
@@ -23,7 +23,7 @@ trait Loggable
         ]);
     }
 
-    public function errorLog(string $channel, string $message, array $context = null): void
+    public function errorLog(string $channel, string $message, ?array $context = null): void
     {
         Log::channel($channel)->error($message, $context);
     }
